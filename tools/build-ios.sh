@@ -12,7 +12,7 @@ xcodebuild -project PokeCatch.xcodeproj -scheme PokeCatch \
 
 APP=build/DerivedData/Build/Products/Release-iphoneos/PokeCatch.app
 test -d "$APP"
-xcrun lipo -verify_arch arm64 "$APP/PokeCatch"
+xcrun lipo "$APP/PokeCatch" -verify_arch arm64
 VERSION=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")
 PACKAGE_DIR=$(mktemp -d "$PWD/build/ipa.XXXXXX")
 mkdir "$PACKAGE_DIR/Payload"
