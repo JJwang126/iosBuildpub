@@ -1,0 +1,81 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        A00000000000000000000001 = {isa = PBXBuildFile; fileRef = B00000000000000000000001; };
+        A00000000000000000000002 = {isa = PBXBuildFile; fileRef = B00000000000000000000002; };
+        A00000000000000000000003 = {isa = PBXBuildFile; fileRef = B00000000000000000000003; };
+        A00000000000000000000004 = {isa = PBXBuildFile; fileRef = B00000000000000000000004; };
+        A00000000000000000000005 = {isa = PBXBuildFile; fileRef = B00000000000000000000005; };
+        A00000000000000000000006 = {isa = PBXBuildFile; fileRef = B00000000000000000000006; };
+        A00000000000000000000007 = {isa = PBXBuildFile; fileRef = B00000000000000000000007; };
+        A0000000000000000000000B = {isa = PBXBuildFile; fileRef = B0000000000000000000000B; };
+        B0000000000000000000000B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameServer.swift; sourceTree = "<group>"; };
+        A0000000000000000000000C = {isa = PBXBuildFile; fileRef = B0000000000000000000000C; };
+        B0000000000000000000000C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSpeedAdapter.swift; sourceTree = "<group>"; };
+        A0000000000000000000000D = {isa = PBXBuildFile; fileRef = B0000000000000000000000D; };
+        B0000000000000000000000D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScriptHandler.swift; sourceTree = "<group>"; };
+        A0000000000000000000000E = {isa = PBXBuildFile; fileRef = B0000000000000000000000E; };
+        B0000000000000000000000E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerSelectionViewController.swift; sourceTree = "<group>"; };
+        A0000000000000000000000F = {isa = PBXBuildFile; fileRef = B0000000000000000000000F; };
+        B0000000000000000000000F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedAssistantView.swift; sourceTree = "<group>"; };
+        A00000000000000000000010 = {isa = PBXBuildFile; fileRef = B00000000000000000000010; };
+        B00000000000000000000010 = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = script-loader.js; sourceTree = "<group>"; };
+        A00000000000000000000011 = {isa = PBXBuildFile; fileRef = B00000000000000000000011; };
+        B00000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = game-speed.js; sourceTree = "<group>"; };
+        B00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+        B00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserViewController.swift; sourceTree = "<group>"; };
+        B00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectRequest.swift; sourceTree = "<group>"; };
+        B00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSResolver.swift; sourceTree = "<group>"; };
+        B00000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDNSProxy.swift; sourceTree = "<group>"; };
+        B00000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        B00000000000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeCatchTests.swift; sourceTree = "<group>"; };
+        B00000000000000000000008 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        B00000000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokeCatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        B0000000000000000000000A = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokeCatchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+
+        C00000000000000000000001 = {isa = PBXGroup; children = (C00000000000000000000002, C00000000000000000000003, C00000000000000000000004); sourceTree = "<group>"; };
+        C00000000000000000000002 = {isa = PBXGroup; children = (B00000000000000000000001, B00000000000000000000002, B00000000000000000000003, B00000000000000000000004, B00000000000000000000005, B00000000000000000000006, B00000000000000000000008, B0000000000000000000000B, B0000000000000000000000C, B0000000000000000000000D, B0000000000000000000000E, B0000000000000000000000F, B00000000000000000000010, B00000000000000000000011); path = PokeCatch; sourceTree = "<group>"; };
+        C00000000000000000000003 = {isa = PBXGroup; children = (B00000000000000000000007); path = PokeCatchTests; sourceTree = "<group>"; };
+        C00000000000000000000004 = {isa = PBXGroup; children = (B00000000000000000000009, B0000000000000000000000A); name = Products; sourceTree = "<group>"; };
+
+        D00000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000005, A0000000000000000000000B, A0000000000000000000000C, A0000000000000000000000D, A0000000000000000000000E, A0000000000000000000000F); runOnlyForDeploymentPostprocessing = 0; };
+        D00000000000000000000002 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000006, A00000000000000000000010, A00000000000000000000011); runOnlyForDeploymentPostprocessing = 0; };
+        D00000000000000000000003 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        D00000000000000000000004 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000007); runOnlyForDeploymentPostprocessing = 0; };
+        D00000000000000000000005 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        D00000000000000000000006 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+
+        E00000000000000000000001 = {isa = PBXNativeTarget; buildConfigurationList = F00000000000000000000002; buildPhases = (D00000000000000000000001, D00000000000000000000003, D00000000000000000000002); buildRules = (); dependencies = (); name = PokeCatch; productName = PokeCatch; productReference = B00000000000000000000009; productType = "com.apple.product-type.application"; };
+        E00000000000000000000002 = {isa = PBXNativeTarget; buildConfigurationList = F00000000000000000000003; buildPhases = (D00000000000000000000004, D00000000000000000000006, D00000000000000000000005); buildRules = (); dependencies = (E00000000000000000000004); name = PokeCatchTests; productName = PokeCatchTests; productReference = B0000000000000000000000A; productType = "com.apple.product-type.bundle.unit-test"; };
+        E00000000000000000000003 = {isa = PBXContainerItemProxy; containerPortal = F00000000000000000000000; proxyType = 1; remoteGlobalIDString = E00000000000000000000001; remoteInfo = PokeCatch; };
+        E00000000000000000000004 = {isa = PBXTargetDependency; target = E00000000000000000000001; targetProxy = E00000000000000000000003; };
+
+        F00000000000000000000000 = {
+            isa = PBXProject;
+            attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1500; TargetAttributes = {E00000000000000000000001 = {CreatedOnToolsVersion = 15.0; }; E00000000000000000000002 = {CreatedOnToolsVersion = 15.0; TestTargetID = E00000000000000000000001; }; }; };
+            buildConfigurationList = F00000000000000000000001;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = zh_CN;
+            hasScannedForEncodings = 0;
+            knownRegions = (zh_CN, en, Base);
+            mainGroup = C00000000000000000000001;
+            productRefGroup = C00000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (E00000000000000000000001, E00000000000000000000002);
+        };
+        F00000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000010, F00000000000000000000011); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        F00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000012, F00000000000000000000013); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        F00000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000014, F00000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        F00000000000000000000010 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_VERSION = 5.0; }; };
+        F00000000000000000000011 = {isa = XCBuildConfiguration; name = Release; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_VERSION = 5.0; VALIDATE_PRODUCT = YES; }; };
+        F00000000000000000000012 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 7; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PokeCatch/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.6; PRODUCT_BUNDLE_IDENTIFIER = com.pokecatch.app; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; }; };
+        F00000000000000000000013 = {isa = XCBuildConfiguration; name = Release; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 7; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PokeCatch/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.6; PRODUCT_BUNDLE_IDENTIFIER = com.pokecatch.app; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; }; };
+        F00000000000000000000014 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.pokecatch.app.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokeCatch.app/PokeCatch"; }; };
+        F00000000000000000000015 = {isa = XCBuildConfiguration; name = Release; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.pokecatch.app.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokeCatch.app/PokeCatch"; }; };
+    };
+    rootObject = F00000000000000000000000;
+}

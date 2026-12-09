@@ -1,0 +1,10 @@
+2026-12-09 | iOS source v1.6 (build 7) | Windows
+
+PASS: 11 Swift files parsed; project references, plist, scheme, assets valid.
+NOT RUN: Swift type checking, Xcode build, XCTest, simulator and iPhone verification.
+
+PASS: Node execution against the current public domestic game bundle; 1/5/10/15/20, helper off restores native speeds, international exclusion, script setter interception and original-resource fallback.
+PASS: Apple API metadata checked for iOS 17 URLSession proxyConfigurations and WKURLSchemeHandler.
+INCLUDED, NOT RUN: 9 XCTest cases.
+UNCHANGED: Android v1.6 APK and source; no capture result or probability modification.
+NOT RUN: actual WebKit custom resource transport/CSP, visual layout, touch/rotation, Xcode compiler/linker, signing, IPA export or device testing.
