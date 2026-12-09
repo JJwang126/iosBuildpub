@@ -1,6 +1,6 @@
 # PokeCatch iOS
 
-原生 iPhone / iPad 网页容器，v1.6 对齐 Android v1.6 的双服选择与国服倍速功能。Windows 下交付完整 Xcode 源码工程；没有生成签名 IPA。现有 Android APK 和旧版 iOS 源码压缩包保留。
+原生 iPhone / iPad 网页容器，v1.6 对齐 Android v1.6 的双服选择与国服倍速功能。Windows 下保留完整 Xcode 源码工程，通过 GitHub macOS 编译生成未签名 IPA。现有 Android APK 和旧版 iOS 源码压缩包保留。
 
 ## 已包含
 
@@ -21,9 +21,11 @@
 
 ## GitHub 云端编译
 
-将本文件夹作为私有 GitHub 仓库的根目录上传，保留 `.github/workflows/ios.yml`。推送到 `main` 后自动构建，也可以在 Actions → Build iOS IPA → Run workflow 手动运行。
+当前仓库为 [JJwang126/iosBuildpub](https://github.com/JJwang126/iosBuildpub)。本文件夹是仓库根目录，保留 `.github/workflows/ios.yml`。推送到 `main` 后自动构建，也可以在 Actions → Build iOS IPA → Run workflow 手动运行。
 
 流程使用 `macos-15` 和 Xcode 16.4，先检查 JavaScript，再构建 arm64 真机 App、打包未签名 IPA，并执行 iPhone 模拟器 XCTest。构建日志和测试结果保留 7 天。成功后从 Actions 的 Artifacts 下载 `PokeCatch-iOS-unsigned`，解压得到 IPA 和 SHA-256 校验文件。
+
+仅模拟器测试构建覆盖 `IPHONEOS_DEPLOYMENT_TARGET=18.4`，规避 [WebKit #293831](https://bugs.webkit.org/show_bug.cgi?id=293831) 记录的 iOS 18.5 模拟器 Swift WebKit 运行库加载问题。真机 Release IPA 的最低版本仍为 iOS 17.0。
 
 **未签名 IPA 需要另行签名才能安装到 iPhone。** 此流程不要求或保存 Apple 账号、证书、描述文件；仓库也不包含游戏账号和登录信息。首次运行前请确认账号的 GitHub Actions 额度可用，流程不会修改账单或付费设置。
 
@@ -37,7 +39,13 @@
 4. 安装到自己的 iPhone 时，选择应用 Target → Signing & Capabilities，启用 Automatically manage signing 并选择自己的 Team。如包名被占用，将 `com.pokecatch.app` 改为自己的唯一 Bundle Identifier；测试 Target 的包名也相应修改。
 5. 连接手机、按系统提示信任电脑并启用开发者模式，在 Xcode 选择该手机后 Run。
 
-Apple 签名资料没有写入工程；当前未生成 IPA。正式归档或导出需要在 Mac 上配置相应签名身份与分发方式。
+Apple 签名资料没有写入工程；云端产物为未签名 IPA。安装前需要配置相应签名身份与分发方式。
+
+## 已验证的云端构建
+
+2026-12-10（北京时间），[GitHub Actions #3](https://github.com/JJwang126/iosBuildpub/actions/runs/48348679119) 全部通过，构建提交 `57c7051`：Xcode 16.4 / iOS 18.5 SDK 完成 Release arm64 真机编译与 IPA 打包，iOS 18.5 模拟器执行 9 项 XCTest，0 失败。模拟器测试部署目标按上文设为 18.4，真机 IPA 保持 17.0。
+
+产物为 `PokeCatch-v1.6-unsigned.ipa`，版本 1.6 / build 7。已检查 ZIP 完整性、arm64 Mach-O、最低 iOS 17.0、内置 JavaScript 资源和下载校验值。尚未签名或在 iPhone 上验收；登录、WebKit 自定义资源/CSP 接入、实际游戏倍速和触控布局仍需真机确认。
 
 ## 构建与测试
 
@@ -56,7 +64,7 @@ xcodebuild -project PokeCatch.xcodeproj -scheme PokeCatch \
   -destination 'platform=iOS Simulator,id=YOUR_SIMULATOR_UDID' test
 ```
 
-测试源码覆盖 CONNECT 分片、透传数据保留、非法协议和端口、超长请求头、DNS CNAME / A 记录及错误响应，另有双服地址、适配边界和脚本地址限制测试。XCTest 尚未执行；测试本身不依赖公网。
+测试源码覆盖 CONNECT 分片、透传数据保留、非法协议和端口、超长请求头、DNS CNAME / A 记录及错误响应，另有双服地址、适配边界和脚本地址限制测试。9 项 XCTest 已在云端模拟器通过；测试本身不依赖公网。
 
 ## 国服倍速的 iOS 接入
 
@@ -72,7 +80,7 @@ xcodebuild -project PokeCatch.xcodeproj -scheme PokeCatch \
 
 交付环境只有 Windows，没有 Xcode、Apple SDK 或 iPhone。已进行 11 份 Swift 文件的语法树解析、Xcode 源文件/资源编译阶段引用、plist、Scheme 和图标检查。另对 2026-12-09 下载的实际国服脚本执行 JavaScript 语法与倍率函数测试，覆盖五档倍率、关闭恢复原版 1×/3×、国际服排除、脚本地址限制和失败回退。
 
-**这些不等于成功编译，Swift 类型检查、XCTest、WKWebView 自定义脚本加载、模拟器和真机运行均尚未执行**。首次使用请在 Mac 上完成上面的构建及测试。
+Windows 静态检查本身不等于成功编译。后续已通过上述 GitHub 云端 Xcode 构建和模拟器 XCTest；WKWebView 自定义脚本/CSP 与真机游戏功能仍未验收。
 
 可选的静态检查工具不参与 App 运行：
 

@@ -1,10 +1,18 @@
-2026-12-09 | iOS source v1.6 (build 7) | Windows
+2026-12-10 (Asia/Shanghai) | iOS v1.6 (build 7)
 
-PASS: 11 Swift files parsed; project references, plist, scheme, assets valid.
-NOT RUN: Swift type checking, Xcode build, XCTest, simulator and iPhone verification.
+REPOSITORY: https://github.com/JJwang126/iosBuildpub (public, requested migration)
+BUILD: https://github.com/JJwang126/iosBuildpub/actions/runs/48348679119
+SOURCE COMMIT: 57c705121f1e0ccb48640b06db625a74f8b6bc08
 
-PASS: Node execution against the current public domestic game bundle; 1/5/10/15/20, helper off restores native speeds, international exclusion, script setter interception and original-resource fallback.
-PASS: Apple API metadata checked for iOS 17 URLSession proxyConfigurations and WKURLSchemeHandler.
-INCLUDED, NOT RUN: 9 XCTest cases.
-UNCHANGED: Android v1.6 APK and source; no capture result or probability modification.
-NOT RUN: actual WebKit custom resource transport/CSP, visual layout, touch/rotation, Xcode compiler/linker, signing, IPA export or device testing.
+PASS: Xcode 16.4 / iOS 18.5 SDK Release iphoneos arm64 build.
+PASS: unsigned IPA packaging and ZIP integrity.
+PASS: 9 XCTest cases on iOS 18.5 simulator; 0 failures.
+Simulator test deployment target: 18.4, WebKit #293831 workaround.
+Device IPA minimum iOS version: 17.0.
+PASS: Node speed/loader tests in GitHub Actions.
+PASS: downloaded artifact SHA256, Mach-O arm64, app version and JS resources.
+PASS: Windows static checks for 11 Swift files, project references, plist, scheme and icons.
+PASS (2026-12-09): Node tests against the current public domestic game bundle.
+
+UNCHANGED: Android v1.6 APK and source; no capture result/probability changes.
+NOT RUN: Apple signing, iPhone installation, game login, WebKit custom resource/CSP integration, real gameplay speed and touch/rotation verification.
