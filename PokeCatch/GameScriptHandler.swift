@@ -61,11 +61,11 @@ final class GameScriptHandler: NSObject, WKURLSchemeHandler {
                     return
                 }
                 let body = GameSpeedAdapter.adapt(source).map { Data($0.utf8) } ?? data
-                let response = HTTPURLResponse(url: resourceURL, statusCode: 200, httpVersion: "HTTP/1.1",
+                let scriptResponse = HTTPURLResponse(url: resourceURL, statusCode: 200, httpVersion: "HTTP/1.1",
                     headerFields: ["Content-Type": "application/javascript; charset=utf-8",
                                    "Access-Control-Allow-Origin": "https://cqmth.asia",
                                    "Cache-Control": "no-store"])!
-                request.schemeTask.didReceive(response)
+                request.schemeTask.didReceive(scriptResponse)
                 request.schemeTask.didReceive(body)
                 request.schemeTask.didFinish()
             }
